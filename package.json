@@ -40,7 +40,7 @@
     "@mephisto5558/mongoose-db": "latest",
     "@snazzah/davey": "^0.2.1",
     "better-ms": "^1.1.7",
-    "cron": "^4.3.3",
+    "cron": "^5.0.1",
     "discord-giveaways": "^6.0.1",
     "discord-tictactoe": "^4.2.1",
     "discord.js": "^14.23.2",
